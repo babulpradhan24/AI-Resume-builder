@@ -1,0 +1,18 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .path-dark { fill: #0f172a; }
+    .path-green { fill: #16a34a; }
+    @media (prefers-color-scheme: dark) {
+      .path-dark { fill: #ffffff; }
+      .path-green { fill: #10b981; }
+    }
+  </style>
+  <path 
+    d="M 75 12.6 A 45 45 0 1 0 87.4 75 L 66.6 75 A 30 30 0 1 1 75 33.4 Z" 
+    class="path-dark"
+  />
+  <path 
+    d="M 40 25 L 65 85 L 90 25 L 82 25 L 68 58.6 L 54 25 Z" 
+    class="path-green"
+  />
+</svg>
